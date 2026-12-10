@@ -1,0 +1,4 @@
+interface:
+  display_name: "Virash Landing Page Writing"
+  short_description: "Write and review Virash product landing pages"
+  default_prompt: "Use $virash-landing-page-writing to revise this Virash landing page while preserving its approved copy and product facts."
