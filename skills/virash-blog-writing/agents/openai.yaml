@@ -1,0 +1,4 @@
+interface:
+  display_name: "Virash Blog Writing"
+  short_description: "Write and revise natural Virash blog copy"
+  default_prompt: "Use $virash-blog-writing to revise this Virash blog section while preserving my intended idea."
