@@ -36,7 +36,7 @@ Use this skill for Virash blog copy. The goal is clear, specific, natural Englis
 | The paragraph sounds like a report or contains unrelated statistics and caveats. | Keep only evidence that supports the section. Attribute it in a short, natural sentence and move back to the reader's creative idea. Remove `These figures show that...` explanations. |
 | A suggestion begins with an awkward hypothetical (`If your besties...`) or uses vague, literary, or uncommon language (`twist`). | Say directly what the reader can make or try. Use familiar words and concrete visuals. |
 | Product campaign copy reads like a standard ad, or its first sentence uses a filler date phrase. | State the dual purpose early: introduce or promote a product while sharing Christmas wishes. Put the product into a clear festive creator scene; remove empty timing phrases such as `As Christmas Eve gets closer`. |
-| A simple How To has three or more steps, repeats the paragraph, or omits a necessary input. | Use two self-contained steps by default. Combine inputs that are uploaded together, then state the generation action and result preview in the next step. |
+| How To steps are compressed into two even though the workflow has more distinct actions, or they repeat the body or omit an input. | Match the number of steps to the actual workflow. Keep each step self-contained and put the actions in the order the user completes them. |
 | A digital card is framed as an extra to a printed card, or the family's 3D Polaroid idea gets lost among other formats. | Keep the digital greeting as the complete output and focus the section on the 3D Polaroid family photo. Mention printing only as an optional user action for the finished still image. |
 | The Introduction is one dense block, explains obvious statistics in a report voice, or repeats the Meta Description. | Split it into one or two short paragraphs, make the data sentence do useful work, and end by leading into the article's ideas. |
 | The Conclusion opens with a crowded list or ends with weak wording such as `feel like your greeting`. | Give it one central closing thought, then add one or two personal details. Use clear wording such as `feel personal` or `feel genuinely yours`, and add a light CTA only when it follows naturally. |
@@ -70,11 +70,11 @@ Use this skill for Virash blog copy. The goal is clear, specific, natural Englis
 
 ### How To
 
-- Use two steps by default. Use three only when the real workflow has three distinct actions. Merge continuous upload and generation actions rather than splitting them to fill a list.
+- Match the number of steps to the real workflow, as with landing page How To copy. Do not force a two-step limit or combine distinct actions just to shorten the list. Keep the steps in the order the user completes them.
 - Make each step self-contained and put actions in the order the interface requires. Keep the language general where the section is general; name the specific template or tool only when the article is teaching that exact workflow.
 - Do not repeat the body paragraph's instructions in a second form. The body should introduce the idea; the steps should tell the reader what to do.
 - For a simple Clone ID flow, use this pattern: (1) upload both the subject photo and the reference photo together; (2) click **Generate**, explain that Clone ID writes the prompt and generates the result in the reference style, then tell the reader to preview it.
-- For Inspiration templates, direct the reader to Inspiration and the relevant template. If upload and **ReCreate** are one continuous action, combine them in one step. Do not claim UI controls or product behavior that have not been confirmed.
+- For Inspiration templates, use the three-step flow when it matches the feature: (1) open Virash Inspiration and choose a template; (2) open it, upload a personal photo or product photo, and click **ReCreate**; (3) preview and export the result. Adjust the steps only when the actual workflow differs. Do not claim UI controls or product behavior that have not been confirmed.
 
 ### Conclusion
 
