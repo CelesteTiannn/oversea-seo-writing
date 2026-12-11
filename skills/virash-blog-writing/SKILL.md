@@ -44,6 +44,17 @@ Use this skill for Virash blog copy. The goal is clear, specific, natural Englis
 
 ## Structure and section logic
 
+### User-approved rhythm for creative greeting and template listicles
+
+- Keep the article easy to scan: SEO Title, Meta Description, H1, a short Introduction, Key Takeaways, audience- or occasion-led H2 sections, one shared How To section, and a short Conclusion.
+- Each main section should open with a concise hook that states the creative result. Continue with the idea and its creator example, then add only the details that help readers picture the fun or emotional payoff. Keep image details brief when the image already shows them.
+- Write to inspire readers to try the idea. Do not turn each section into advice for deciding when to send a greeting, whom to send it to, or which format to choose. Audience labels in headings can help readers scan, but the body should focus on the creative experience and feeling.
+- Add small, specific emotional moments selectively, not in every section. Examples include a relative recognizing a familiar face in a family card, friends claiming their photo in a Friendsmas design, or a partner seeing a line that feels meant for them. Avoid generic emotional claims and invented reactions.
+- Keep the body light and blog-like. Avoid PR or report language, unnecessary statistics, hard-sell product mentions, repeated explanations of the image, and explanatory prose that makes a simple joke less funny. Preserve creator handles, supplied examples, and key phrases when they carry the idea.
+- Use one shared How To for an article when the same product workflow applies across sections. For Inspiration templates, explain that nearly all templates mentioned in the article can be found in Inspiration, then give the three actual actions: choose a template, upload the requested photo or product photo and click **ReCreate**, then preview and export. Keep the steps general enough to apply across the article.
+- Use familiar, direct wording. Do not use phrases the user has rejected, including `mock-serious`; avoid awkward labels such as `Pet Fellows` (use `Pet Lovers` or another natural audience label).
+- Keep the Conclusion short. Close on the article's central feeling and, if useful, one concrete detail. Avoid turning the ending into a list of recipient types or another decision guide.
+
 ### Introduction
 
 - Open with a short, clear takeaway or reader situation. Do not repeat the title in different words.
