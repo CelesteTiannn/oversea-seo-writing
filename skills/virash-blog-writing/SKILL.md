@@ -44,6 +44,10 @@ Use this skill for Virash blog copy. The goal is clear, specific, natural Englis
 
 ## Structure and section logic
 
+### General trend roundup blogs
+
+For trend articles about holidays, seasonal moments, social platforms, or other timely topics, use the reusable [Trend Blog Writing Framework](references/trend-blog-framework.md). Keep this format distinct from creative greeting and template listicles: list individual trends directly, use Key Takeaways to summarize a few major themes rather than every item, and let the length of each trend entry follow the material.
+
 ### User-approved rhythm for creative greeting and template listicles
 
 - Keep the article easy to scan: SEO Title, Meta Description, H1, a short Introduction, Key Takeaways, audience- or occasion-led H2 sections, one shared How To section, and a short Conclusion.
