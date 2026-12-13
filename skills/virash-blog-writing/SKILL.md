@@ -62,8 +62,8 @@ For trend articles about holidays, seasonal moments, social platforms, or other 
 ### Introduction
 
 - Open with a short, clear takeaway or reader situation. Do not repeat the title in different words.
-- Keep the Introduction within the blog guide's 150–200 word standard and split it into one or two readable paragraphs. Check the word count before delivery; do not cut below the standard or add filler just to reach it.
-- Keep the tone light, natural, and blog-like. Give the reader a clear reason the topic matters before introducing supporting evidence. Avoid report language and repeated lists of the article's examples.
+- For trend blogs, do not force a fixed word count. Make the Introduction complete: explain the topic's background, what the article covers, why it matters to the target audience, and add a small amount of relevant, reliable evidence when available. Do not cut needed context or add filler to reach an arbitrary length.
+- Keep the tone light, natural, and blog-like. Give the reader a clear reason the topic matters before introducing supporting evidence. Avoid report language and repeated lists of the article's examples. For other blog formats, follow the applicable SEO word-count standard.
 - If data belongs here, use it briefly to support the seasonal or cultural context. Link report names inline, state what each source measured, and avoid an explanatory sentence that merely restates the numbers.
 - End by introducing what the article will help the reader do. Do not copy the Meta Description verbatim.
 
@@ -121,5 +121,5 @@ Before delivering, read the title, Introduction, Key Takeaways, every section, H
 - Confirm that the user's main idea, concrete example, important metrics, romantic wording, named effect/template, and requested keywords are still present.
 - Check for vague hooks, `if` openers that weaken a direct suggestion, rare or awkward vocabulary, unnatural compounds, unnecessary hyphens, and long sentences with overloaded lists.
 - Check that each sentence adds new information; remove report filler, unrelated data, repetition, and redundant How To instructions.
-- Confirm that the Meta Description is no more than 160 characters and the Introduction is 150–200 words, split into one or two readable paragraphs. Check that the tone is light and natural and that the Introduction does not repeat the Meta Description; the Conclusion has one clear takeaway and a natural ending.
+- Confirm that the Meta Description is no more than 160 characters. For trend blogs, check that the Introduction covers the background, article scope, audience relevance, and concise authority support without forcing a word count; for other blog formats, apply the relevant word-count standard. Keep the tone light and natural and do not repeat the Meta Description; give the Conclusion one clear takeaway and a natural ending.
 - Keep product facts, creator data, platform attribution, and user instructions accurate. Flag unresolved source or product claims instead of inventing details.
