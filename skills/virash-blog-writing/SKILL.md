@@ -62,9 +62,16 @@ For trend articles about holidays, seasonal moments, social platforms, or other 
 ### Introduction
 
 - Open with a short, clear takeaway or reader situation. Do not repeat the title in different words.
-- Split a long Introduction into one or two readable paragraphs; do not leave roughly 175 words in one block. The usual blog guide may set a 150–200 word target, but follow the user's explicit target (for example, about 130 words) and never pad with irrelevant material.
-- If survey data belongs here, connect it naturally to the reader scenario, state the source and the correct respondent group, then move on. Do not add an explanatory sentence that merely restates the numbers.
+- Keep the Introduction within the blog guide's 150–200 word standard and split it into one or two readable paragraphs. Check the word count before delivery; do not cut below the standard or add filler just to reach it.
+- Keep the tone light, natural, and blog-like. Give the reader a clear reason the topic matters before introducing supporting evidence. Avoid report language and repeated lists of the article's examples.
+- If data belongs here, use it briefly to support the seasonal or cultural context. Link report names inline, state what each source measured, and avoid an explanatory sentence that merely restates the numbers.
 - End by introducing what the article will help the reader do. Do not copy the Meta Description verbatim.
+
+### Meta Description
+
+- Keep the Meta Description within 160 characters, including spaces.
+- Summarize the article's topic and reader value in natural language; do not list every trend or repeat a full sentence from the Introduction.
+- Check the character count before delivery.
 
 ### Key Takeaways
 
@@ -114,5 +121,5 @@ Before delivering, read the title, Introduction, Key Takeaways, every section, H
 - Confirm that the user's main idea, concrete example, important metrics, romantic wording, named effect/template, and requested keywords are still present.
 - Check for vague hooks, `if` openers that weaken a direct suggestion, rare or awkward vocabulary, unnatural compounds, unnecessary hyphens, and long sentences with overloaded lists.
 - Check that each sentence adds new information; remove report filler, unrelated data, repetition, and redundant How To instructions.
-- Confirm that the Intro is readable in paragraphs and does not repeat the Meta Description; the Conclusion has one clear takeaway and a natural ending.
+- Confirm that the Meta Description is no more than 160 characters and the Introduction is 150–200 words, split into one or two readable paragraphs. Check that the tone is light and natural and that the Introduction does not repeat the Meta Description; the Conclusion has one clear takeaway and a natural ending.
 - Keep product facts, creator data, platform attribution, and user instructions accurate. Flag unresolved source or product claims instead of inventing details.
