@@ -96,9 +96,12 @@ Across the full page, keep repeated meaningful content words to three uses or fe
 ### Use Cases
 
 - Start from scenarios provided by the user or agreed through research. Preserve approved titles exactly and map complementary keywords to each body.
-- Name the creator's actual goal and why the tool helps in that scenario. Let the title state the scenario and the body add context, product value, and outcome.
+- Name the specific content the creator wants to produce and the difficulty they face. Identify the confirmed Virash feature or setting that addresses that difficulty, explain how it helps, and state the concrete result the creator can make. A pain point alone or a generic instruction to use Virash is incomplete.
+- Give each title a recognizable output or scenario. Vary natural title structures instead of making every title start with a verb. In the body, connect the creator's need to the relevant feature and its result. Use a specific example or setting when it makes that connection clearer.
+- For a product teaser, for example, connect the need for realistic visuals that fit the brand to product photo input and prompts for lighting, setting, and camera style. Describe the intended polished teaser without guaranteeing exact product fidelity.
 - Keep scenarios distinct. Do not repeat the same link, photo, and generation checklist in every card. Include the input only when it clarifies why that scenario uses it.
 - Avoid abstract imagery, unprovided scene details, and shrinking the scenario beyond confirmed product capability. Do not remove the core point just to hit a character limit; first cut repetition, then rewrite around the missing useful detail.
+- Check each card for the creator's goal, specific pain point, matching feature or setting, how it solves the problem, and the visible result. Verify claims against product information and avoid promising unconfirmed automatic functions. Use familiar, natural English and place relevant keywords where they fit the scenario. Tool labels in a keyword table can indicate best fit without restricting other relevant uses.
 
 ### FAQ
 
