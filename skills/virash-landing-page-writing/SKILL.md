@@ -87,6 +87,26 @@ Across the full page, keep repeated meaningful content words to three uses or fe
 - Make general capabilities clear before giving platform examples. Mention platform names to explain support or format fit, not to imply a general feature is platform specific.
 - Preserve concrete benefits such as character consistency down to fingernails when relevant. Keep anime/style support secondary unless the page section is about creative styles.
 
+#### Feature titles and body structure
+
+- Before drafting, map every brief annotation to the reader's goal, a verified capability, and a visible or practical result. Give each card a separate purpose. Keep approved wording and flag unsupported claims separately.
+- Use Title Case and a clear verb. Aim for 45 characters or fewer, with no colon or hyphen. Prefer familiar inputs and concrete results. “Recreate Trending Shorts with Your Own Photo” makes the starting material obvious. “Turn Ideas and Photos into Finished Shorts” names the transformation. “Grab Attention with Trending Hooks” expresses the goal beyond customization. Vary verbs and avoid repeating “Create” or “without filming” across headings.
+- Open with one short sentence that can stand alone. Add the benefit the heading leaves out, such as avoiding repeated prompt testing. Integrate the obstacle through time saved, cost avoided or a creative possibility. Avoid generic questions and statements about what users need.
+- Develop the benefit through a specific product action. Explain what the technology uses, what it changes and how that helps. Keep the same subject or idea flowing across sentences. Use a separate sentence when control passes from automatic generation to the creator. End on a concrete result or useful choice without repeating the opening. These are writing functions, not a fixed sentence count.
+
+#### Common problems and fixes
+
+- Instructions crowd out the benefit. Replace a string of upload, select and generate commands with an explanation of how the feature works. Reserve the full sequence for How To.
+- Overcompression removes the mechanism. Cut filler first. For recreation, distinguish key moments and structure used to write a script from motion control used to follow footwork and timing. Do not promise perfect replication.
+- A list of inputs leaves value unclear. Connect text and photos to attainable results, such as cinematic transitions or a studio look without renting equipment.
+- A preset sounds like a gallery. Explain how users bring their character and setting into the opening. Keep later frame editing distinct from preset generation. Mention creator research and update frequency only when confirmed.
+- A generic convenience claim hides the difference between platforms. Give each supported platform a concrete task. Verify availability, installation claims and mobile controls before publication.
+- Repetition across cards makes the section feel mechanical. Read the titles together, then read only the opening sentences. Each should add a distinct benefit. Use familiar English, natural keyword placement and precise verbs.
+
+#### Acceptance check
+
+Count each final body independently, including spaces and punctuation, excluding headings, Markdown and count annotations. **350 characters is the maximum, not a target.** Use no hyphens in bodies. Rephrase naturally instead of removing required punctuation. Check heading length separately and display both counts. Confirm every supported brief point survives the edit, each claim has evidence, and the reader can explain the benefit, mechanism and result. Revise and recount any failed field.
+
 ### How To
 
 - Use three balanced single paragraph cards for separate creation paths by default. When cards are used, aim for a similar visual length, usually around 105–120 characters each. Use three short sequential steps when the product flow is inherently linear. Each card/step must include the action needed and any required input.
