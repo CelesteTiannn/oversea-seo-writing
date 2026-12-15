@@ -79,6 +79,25 @@ Across the full page, keep repeated meaningful content words to three uses or fe
 - Make the H1, body, and CTA read as one unit. Check repeated nouns, overlapping inputs, and duplicated endings. Preserve approved Hero copy; place optional variants elsewhere.
 - When proposing a Hero CTA, review the current competitor research for action wording, expected destination, and user next step. Use it as context, not as copy to imitate. Preserve a finalized CTA exactly.
 
+#### Selecting the Meta and Hero promise
+
+- Start with the search intent and the creator's desired outcome. For broad Virash generation pages, use the product team's priority order when choosing among relevant strengths: AI video generation agent > AI Influencer > Inspiration library > Hook generator. This ranks messaging priorities, not measured performance. Keep a specialist page focused on its own query. Do not lead a general generator page with a secondary tool just to sound different.
+- Related pages can share capabilities and secondary keywords. Differentiate through the headline verb, creator goal and tangible result. The TikTok example emphasizes filming avoided. The Shorts example emphasizes starring in a trend through an avatar. Treat “Go Viral” as an aspiration and never guarantee views.
+- Use the primary keyword naturally in the title and body. Let the headline express the desired outcome, then explain the product's role. In the approved two-sentence pattern, sentence one connects tool, output and subject. Sentence two links the necessary inputs to the work the agent takes over. Avoid repeating the same input as both idea and prompt or listing every tool.
+- Check input logic before shortening. In this avatar example the reference photo supplies appearance and either a prompt or a video link supplies direction. Preserve both roles and the agent's scriptwriting and generation. Verify the workflow for each new page before promising the same combination.
+
+#### Approved YouTube Shorts Meta title and Hero reference
+
+**SEO Title and H1** (54 characters)
+
+AI YouTube Shorts Generator: Go Viral with Your Avatar
+
+**Hero Body** (207 characters, approved page exception to the usual 150–200 target)
+
+Virash’s AI YouTube Shorts Generator turns your ideas into videos starring your AI avatar. Upload a reference photo, add a prompt or video link, and let the AI agent write the script and generate your Short.
+
+Keep the approved pair verbatim. Report the exception when checking length. Do not extend it to other pages or silently trim the photo reference.
+
 ### Features
 
 - Make the Features section heading clearly identify a product feature area. Do not turn it into a use case or squeeze several feature benefits into one section heading. Use a natural action such as `Explore URL to Video Features` when it fits.
