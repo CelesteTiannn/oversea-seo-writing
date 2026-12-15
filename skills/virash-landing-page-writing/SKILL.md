@@ -54,7 +54,7 @@ Use this skill only for Virash product landing pages and related landing page co
 | Feature Title | 45 characters maximum where possible. Title Case, verb led, no colon or hyphen. Preserve an approved title verbatim, even if it is an explicit exception. |
 | Feature Body | 350 characters maximum. No hyphens. Open with one concise standalone benefit sentence, then explain how the product delivers it and add a useful detail or result. |
 | How To card or step | 120 characters maximum per card or step. Usually use three balanced feature cards; use three ordered steps only for a genuinely linear workflow. Make each item self contained. |
-| Use Case title and body | Action led title. Aim for 170–180 characters per body when the page uses Use Cases. Each card should express a different creator scenario. |
+| Use Case title and body | Name the output and its distinguishing quality. Vary title structures. Treat 170–180 characters as a compact layout target only. Allow fuller bodies when needed for clarity unless the page has a hard limit. Count title and body separately, excluding tabs. |
 | FAQ question and answer | Sentence case questions. Usually 20–35 words per answer, no hyphens. Answer directly in paragraph one; add one distinct detail after a blank line. |
 | Bottom CTA | Heading, short subcopy, and button. Reinforce the page's main difference without copying the Hero. The button must match its destination. |
 
@@ -102,11 +102,47 @@ Across the full page, keep repeated meaningful content words to three uses or fe
 - Keep scenarios distinct. Do not repeat the same link, photo, and generation checklist in every card. Include the input only when it clarifies why that scenario uses it.
 - Avoid abstract imagery, unprovided scene details, and shrinking the scenario beyond confirmed product capability. Do not remove the core point just to hit a character limit; first cut repetition, then rewrite around the missing useful detail.
 - Check each card for the creator's goal, specific pain point, matching feature or setting, how it solves the problem, and the visible result. Verify claims against product information and avoid promising unconfirmed automatic functions. Use familiar, natural English and place relevant keywords where they fit the scenario. Tool labels in a keyword table can indicate best fit without restricting other relevant uses.
-- Other examples for planning, where supported
-  - Educational videos need concrete visuals that explain the point. Connect prompts or images to scenes viewers can follow.
-  - Fashion videos need fresh outfit presentations. Connect different templates to creative reveals that help the look stand out.
-  - Trend reactions need a recognizable format with the creator's own character. Explain what the reference contributes and what the new character changes.
-  - Faceless commentary needs relevant visuals without filming the creator. Connect script based scene prompts to the points being made. Verify any claim about automatic timing or synchronization.
+#### Body structure and editing
+
+- Plan the creator's goal, the obstacle, the relevant feature or setting, how it changes the work, and the result. These are editorial checks, not a fixed sentence order. Keep the obstacle clear through the situation or the effort saved. Avoid announcing what each type of creator needs.
+- Open with the most recognizable part of the situation, a specific capability, a desired look, or a reason to act now. Bridge to the product through the same object or action. Show what the control changes and why that change matters to the finished video or the creator's workload. Stop when the outcome is clear.
+- Avoid overcompression. Compare the revision with the brief for lost details, especially which setting matters, how it works and what becomes easier. Remove filler and repeated benefits first. Do not replace concrete features with generic claims or narrow a broad use case to an invented example. Respect explicit layout limits.
+- Read the cards together. Vary openings, sentence lengths and endings. Replace awkward phrases and noun stacks with familiar verbs. Rephrase compounds naturally or keep necessary hyphens. Avoid repeated problem statements, feature lists, disconnected commands and generic closing slogans.
+- Reject a body if a reader cannot tell which feature helps with the specific obstacle, what it changes, or what the result looks like. Distinguish underlying technology from a selectable control. Check current product support before reusing claims.
+
+#### Approved YouTube Shorts copy and sentence analysis
+
+Preserve the following five examples as editorial references. Reuse the reasoning and rhythm across pages. Verify product claims independently for each new context.
+
+##### Professional Educational YouTube Shorts
+
+Stock footage rarely captures exactly what you want to explain, especially when it comes to abstract concepts. With advanced AI video models including Seedance, Virash turns your prompts and reference images into detailed visuals that make complex ideas easier to understand.
+
+**Why it works** — Sentence one identifies the mismatch between available footage and the lesson. Sentence two connects the model and the creator's inputs to a tailored visual, then ends with the learner's understanding. The model name alone would leave the teaching problem unanswered.
+
+##### Outfit Reveal Videos That Catch the Eye
+
+A simple outfit photo can easily get lost in a busy feed. Virash’s playful AI templates turn your everyday looks into creative outfit reveals with unexpected transitions. Explore the Inspiration library, updated in real time, for fresh ways to make your fashion Shorts stand out.
+
+**Why it works** — The first sentence places the photo in a crowded feed. The second shows how transitions change the presentation. The third gives the library a separate purpose, helping creators find new ideas for future looks. Avoid promising reach.
+
+##### Trend and Reaction Shorts with Your Character
+
+Powered by an advanced AI motion control engine, Virash captures the movements, gestures, and timing of your reference video. With just a selfie or a saved character, you can join the latest YouTube Shorts trends without spending hours practicing dance moves or filming reactions.
+
+**Why it works** — The first sentence connects the underlying engine to motion and timing. The second explains what the creator supplies, then makes the time pressure tangible through rehearsal and filming avoided. Do not invent an engine selection step or guarantee exact replication.
+
+##### Realistic Product Teaser Videos
+
+Bring the look of a professional studio shoot to your product videos with realistic lighting, smooth transitions, and cinematic camera movements. Virash lets you fine-tune these details frame by frame with simple text prompts, highlighting your product’s texture and design while staying true to your brand’s aesthetic.
+
+**Why it works** — First name the studio look and the visual details behind it. Then connect those same details to prompt editing. The ending answers both product and brand concerns, showing material and design clearly while preserving the brand aesthetic.
+
+##### Faceless POV and AI Podcast Shorts
+
+Share your take on trending topics while the conversation is still going. Let an AI influencer present your script, or use Virash’s Image to Video and Text to Video tools to generate visuals that complement your commentary. Bring your ideas to life without setting up a camera or appearing on screen.
+
+**Why it works** — The opening conveys urgency through the live conversation. The middle distinguishes two creative routes, a presenter delivering the script or visuals supporting the narration. The ending resolves production time and camera exposure. Do not imply automatic synchronization without evidence.
 
 ### FAQ
 
