@@ -92,11 +92,15 @@ Across the full page, keep repeated meaningful content words to three uses or fe
 
 AI YouTube Shorts Generator: Go Viral with Your Avatar
 
-**Hero Body** (207 characters, approved page exception to the usual 150–200 target)
+**Hero Body** (195 characters)
 
-Virash’s AI YouTube Shorts Generator turns your ideas into videos starring your AI avatar. Upload a reference photo, add a prompt or video link, and let the AI agent write the script and generate your Short.
+Virash’s AI YouTube Shorts Generator creates videos starring your AI avatar. Upload a reference photo and add a text prompt or video link. The AI agent writes the script and generates your Short.
 
-Keep the approved pair verbatim. Report the exception when checking length. Do not extend it to other pages or silently trim the photo reference.
+**Suggested CTA** (15 characters)
+
+Create My Short
+
+Use this CTA when the button opens the creation flow. Keep the reference photo and the choice of a text prompt or a video link within the usual 150–200 character limit.
 
 ### Features
 
