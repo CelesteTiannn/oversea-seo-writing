@@ -102,6 +102,11 @@ Across the full page, keep repeated meaningful content words to three uses or fe
 - Keep scenarios distinct. Do not repeat the same link, photo, and generation checklist in every card. Include the input only when it clarifies why that scenario uses it.
 - Avoid abstract imagery, unprovided scene details, and shrinking the scenario beyond confirmed product capability. Do not remove the core point just to hit a character limit; first cut repetition, then rewrite around the missing useful detail.
 - Check each card for the creator's goal, specific pain point, matching feature or setting, how it solves the problem, and the visible result. Verify claims against product information and avoid promising unconfirmed automatic functions. Use familiar, natural English and place relevant keywords where they fit the scenario. Tool labels in a keyword table can indicate best fit without restricting other relevant uses.
+- Other examples for planning, where supported
+  - Educational videos need concrete visuals that explain the point. Connect prompts or images to scenes viewers can follow.
+  - Fashion videos need fresh outfit presentations. Connect different templates to creative reveals that help the look stand out.
+  - Trend reactions need a recognizable format with the creator's own character. Explain what the reference contributes and what the new character changes.
+  - Faceless commentary needs relevant visuals without filming the creator. Connect script based scene prompts to the points being made. Verify any claim about automatic timing or synchronization.
 
 ### FAQ
 
