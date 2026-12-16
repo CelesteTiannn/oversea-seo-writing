@@ -24,7 +24,7 @@ Use this reference when writing a full product page, reviewing an SEO/GEO plan, 
 ## Full-page editorial and SEO checks
 
 - Verify the finalized title, H1, Meta, Hero and CTA together. Keep the main keyword where required and preserve fixed titles verbatim.
-- Verify applicable title, body and card limits with a script. FAQ answers and opening sentences have no length target or limit. Review directness, completeness, clarity, paragraph structure and repetition. Never fail an FAQ for its word count. Scan for em dashes, unnecessary hyphens, forbidden punctuation, accidental HTML entities, and invalid symbols.
+- Verify applicable title, body and card limits with a script. FAQ answers and opening sentences have no length target or limit. Check that the first sentence gives a short, direct answer. Review completeness, clarity, paragraph structure and repetition. Never fail an FAQ for its word count. Scan for em dashes, unnecessary hyphens, forbidden punctuation, accidental HTML entities, and invalid symbols.
 - Confirm the Hero includes the primary keyword when required, keeps the supported input sequence clear, avoids overlapping inputs, and does not contradict supported formats or platform access.
 - For the Features and Use Cases section H2s, allow a question or a statement without forced alternation. Do not apply this check to H3s. Check individual Feature titles for distinct capabilities and Use Case titles for concrete scenarios or outcomes. Remove unrequested Tab labels or audience prefixes from Use Cases. Do not impose an initial verb or a syntax quota. Preserve approved titles.
 - Check Features and Use Cases for scope before delivery. Revise any failure and recount the affected fields.
