@@ -55,10 +55,10 @@ Use this skill only for Virash product landing pages and related landing page co
 | Feature Body | 350 characters maximum. No hyphens. Open with one concise standalone benefit sentence, then explain how the product delivers it and add a useful detail or result. |
 | How To card or step | 120 characters maximum per card or step. Usually use three balanced feature cards; use three ordered steps only for a genuinely linear workflow. Make each item self contained. |
 | Use Case title and body | Name the output and its distinguishing quality. Vary title structures. Treat 170–180 characters as a compact layout target only. Allow fuller bodies when needed for clarity unless the page has a hard limit. Count title and body separately. Deliver only the title and body unless the user explicitly requests labels. |
-| FAQ question and answer | Sentence case questions. Usually 20–35 words per answer, no hyphens. Answer directly in paragraph one; add one distinct detail after a blank line. |
+| FAQ question and answer | Sentence case questions. No target or limit for the answer or its first sentence. Avoid hyphens. Answer directly in paragraph one; add one distinct detail after a blank line. |
 | Bottom CTA | Heading, short subcopy, and button. Reinforce the page's main difference without copying the Hero. The button must match its destination. |
 
-Count characters programmatically, including spaces and punctuation. Put a parenthetical count after every delivered English copy field. Exclude the count annotation itself. For FAQ answers, provide the word count as well.
+Count characters programmatically, including spaces and punctuation. Put a parenthetical count after every delivered English copy field. Exclude the count annotation itself. FAQ counts are descriptive only.
 
 Across the full page, keep repeated meaningful content words to three uses or fewer and to two uses or fewer within one module. Brand/product names and required keyword phrases are exceptions. Vary adjacent Feature and Use Case sentence patterns without sacrificing clarity.
 
@@ -199,6 +199,8 @@ Share your take on trending topics while the conversation is still going. Let an
 **Why it works** — The opening conveys urgency through the live conversation. The middle distinguishes two creative routes, a presenter delivering the script or visuals supporting the narration. The ending resolves production time and camera exposure. Do not imply automatic synchronization without evidence.
 
 ### FAQ
+
+- Match length to the question. Preserve the complete answer, product details and necessary qualifications. Remove repetition. Never trim or pad to reach a word count. This supersedes older answer and first sentence targets in GEO and competitor references.
 
 - Prefer natural, brand neutral discovery questions that match real queries. Use sentence case.
 - In paragraph one, answer the question completely and explicitly name Virash or the feature. For yes/no questions, begin with `Yes.` or `No.` and state the capability or limit immediately. After a blank line, add one new detail, spec, or next step.
