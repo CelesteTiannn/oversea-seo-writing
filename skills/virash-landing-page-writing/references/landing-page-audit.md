@@ -26,6 +26,8 @@ Use this reference when writing a full product page, reviewing an SEO/GEO plan, 
 - Verify the finalized title, H1, Meta, Hero and CTA together. Keep the main keyword where required and preserve fixed titles verbatim.
 - Verify all title, body, card, and FAQ limits with a script. Scan for em dashes, unnecessary hyphens, forbidden punctuation, accidental HTML entities, and invalid symbols.
 - Confirm the Hero includes the primary keyword when required, keeps the supported input sequence clear, avoids overlapping inputs, and does not contradict supported formats or platform access.
+- Check the Features H2 for a clear feature label. Read the H3s together for distinct capabilities, varied syntax and natural wording. Accept noun phrases and descriptive or action titles. Do not impose an initial verb or a syntax quota. Preserve approved titles.
+- Check that general features stay broadly applicable, that examples add information, and that editing before and after generation is accurately distinguished. Remove duplicate benefits, disconnected final sentences and unsupported claims about speed or outcomes.
 - Confirm each Feature starts with a concrete benefit, explains how the product delivers it, and adds a useful fact or result. Related specs belong together. Do not use the same capability as the main point in multiple Features.
 - Confirm How To includes every required input and action in interface order. Cards are self-contained and balanced; sequential steps are used only for a genuinely linear workflow.
 - Confirm Use Cases begin with user-approved directions, keep approved titles, map complementary keywords, express distinct user motives, and add detail beyond each title.
