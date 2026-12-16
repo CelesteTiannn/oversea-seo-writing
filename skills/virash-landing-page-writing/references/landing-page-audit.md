@@ -23,6 +23,9 @@ Use this reference when writing a full product page, reviewing an SEO/GEO plan, 
 
 ## Full-page editorial and SEO checks
 
+- Report Feature H3 keyword matches separately from body matches. For five cards, aim for one or two topical H3s and one or two exact primary keyword mentions in the bodies. Exclude other sections. State any natural exceptions without forcing terms. Check platform terms across Features and FAQ against the latest approved list.
+- Check that each H3 answers its H2. Who calls for an audience and optional goal. What calls for a use, format or result. Verify the heading preserves every central benefit, including both customization and editing when relevant. Preserve approved headings and omit extra labels.
+
 - Verify the finalized title, H1, Meta, Hero and CTA together. Keep the main keyword where required and preserve fixed titles verbatim.
 - Verify applicable title, body and card limits with a script. FAQ answers and opening sentences have no length target or limit. Check that the first sentence gives a short, direct answer. Review completeness, clarity, paragraph structure and repetition. Never fail an FAQ for its word count. Scan for em dashes, unnecessary hyphens, forbidden punctuation, accidental HTML entities, and invalid symbols.
 - Confirm the Hero includes the primary keyword when required, keeps the supported input sequence clear, avoids overlapping inputs, and does not contradict supported formats or platform access.
