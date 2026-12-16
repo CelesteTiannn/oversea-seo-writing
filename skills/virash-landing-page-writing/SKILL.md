@@ -54,7 +54,7 @@ Use this skill only for Virash product landing pages and related landing page co
 | Feature Title | 45 characters maximum where possible. Title Case, varied structures, no colon or hyphen. Preserve an approved title verbatim, even if it is an explicit exception. |
 | Feature Body | 350 characters maximum. No hyphens. Open with one concise standalone benefit sentence, then explain how the product delivers it and add a useful detail or result. |
 | How To card or step | 120 characters maximum per card or step. Usually use three balanced feature cards; use three ordered steps only for a genuinely linear workflow. Make each item self contained. |
-| Use Case title and body | Name the output and its distinguishing quality. Vary title structures. Treat 170–180 characters as a compact layout target only. Allow fuller bodies when needed for clarity unless the page has a hard limit. Count title and body separately, excluding tabs. |
+| Use Case title and body | Name the output and its distinguishing quality. Vary title structures. Treat 170–180 characters as a compact layout target only. Allow fuller bodies when needed for clarity unless the page has a hard limit. Count title and body separately. Deliver only the title and body unless the user explicitly requests labels. |
 | FAQ question and answer | Sentence case questions. Usually 20–35 words per answer, no hyphens. Answer directly in paragraph one; add one distinct detail after a blank line. |
 | Bottom CTA | Heading, short subcopy, and button. Reinforce the page's main difference without copying the Hero. The button must match its destination. |
 
@@ -113,7 +113,7 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 #### Feature titles and body structure
 
 - Before drafting, map every brief annotation to the reader's goal, a verified capability, and a visible or practical result. Give each card a separate purpose. Keep approved wording and flag unsupported claims separately.
-- Write H3s in Title Case, at most 45 characters, without colons or hyphens. Choose the clearest name for the capability, control or result. Noun phrases, descriptive phrases and action titles are all valid. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
+- Write H3s in Title Case, at most 45 characters, without colons or hyphens. Choose the clearest name for the capability, control or result. For both Features and Use Cases, mix concrete reader questions with statements that describe a capability or outcome. Answer a question directly in the opening sentence. Avoid empty sales questions. Short phrases and action titles also work when clearer. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
 - “Hooks Tailored to Each Platform” names scope. “Custom Hooks You Can Edit Frame by Frame” names control. “Turn Ideas and Photos into Finished Shorts” works for a transformation. These examples illustrate choices, not a formula.
 - Keep general features relevant across audiences. Explain the mechanism and practical benefit before adding optional detail. Omit niche examples and sample prompts used as filler. Distinguish preset customization before generation from later editing and regeneration when supported. Link the final result to the mechanism and remove repeated claims. Verify timing and quality claims before publication.
 - Open with one short sentence that can stand alone. Add the benefit the heading leaves out, such as avoiding repeated prompt testing. Integrate the obstacle through time saved, cost avoided or a creative possibility. Avoid generic questions and statements about what users need.
@@ -139,6 +139,8 @@ Count each final body independently, including spaces and punctuation, excluding
 - Avoid repeating the Feature copy. How To explains the user action; Features explain the benefit and capability.
 
 ### Use Cases
+
+- Default to a heading and paragraph only. Omit Tab labels and audience prefixes unless explicitly requested. A junior draft or CMS field does not establish a writing convention. Review each set of headings for varied questions and statements without forced alternation.
 
 - Start from scenarios provided by the user or agreed through research. Preserve approved titles exactly and map complementary keywords to each body.
 - Name the specific content the creator wants to produce and the difficulty they face. Identify the confirmed Virash feature or setting that addresses that difficulty, explain how it helps, and state the concrete result the creator can make. A pain point alone or a generic instruction to use Virash is incomplete.
