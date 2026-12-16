@@ -102,12 +102,19 @@ Create My Short
 
 Use this CTA when the button opens the creation flow. Keep the reference photo and the choice of a text prompt or a video link within the usual 150–200 character limit.
 
+### Generality and specificity in Features and Use Cases
+
+- Keep general Features useful across the industries and formats the capability supports. Each Use Case addresses a shared task or difficulty across its intended creator category. Respect any narrower scope the user specifies.
+- Make the copy specific through the actual obstacle, verified feature or setting, how it works and the resulting improvement. When a paragraph feels thin, restore missing mechanisms, controls or benefits. Never pad it with an example.
+- Unless the user explicitly asks to include one, omit individual creative examples, invented plots, props, character actions and sample prompts. Extract the common need and product value from illustrative material supplied in a brief. Preserve approved copy and explicitly requested examples.
+- These rules govern landing page Features and Use Cases. Blog examples follow the article brief.
+
 ### Features
 
 - Only the section H2s for Features and Use Cases may vary between a direct question and a statement according to the topic. No forced alternation. This guidance does not apply to individual H3s. The Features H2 should identify the tool’s capabilities and the Use Cases H2 should introduce real applications. Keep Why focused on reasons to choose this tool, Features on its capabilities, Use Cases on audience outcomes and How To on steps. Avoid generic “What You Can Do” headings.
 - Open with a complete benefit, not a fragment or a paraphrase of the heading. Expand in this order: outcome, concrete product action or capability, useful detail/spec, practical creative result.
 - Keep each Feature focused on one core action. Group related specs together; do not repeat the same explanation or editing capability across neighboring cards.
-- Make general capabilities clear before giving platform examples. Mention platform names to explain support or format fit, not to imply a general feature is platform specific.
+- Keep general capabilities broadly applicable. Mention platform names to explain support or format fit, not to imply a general feature is platform specific.
 - Preserve concrete benefits such as character consistency down to fingernails when relevant. Keep anime/style support secondary unless the page section is about creative styles.
 
 #### Feature titles and body structure
@@ -115,7 +122,7 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 - Before drafting, map every brief annotation to the reader's goal, a verified capability, and a visible or practical result. Give each card a separate purpose. Keep approved wording and flag unsupported claims separately.
 - Write H3s in Title Case, at most 45 characters, without colons or hyphens. Choose the clearest name for the capability, control or result. Noun phrases, descriptive phrases and action titles are all valid. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
 - “Hooks Tailored to Each Platform” names scope. “Custom Hooks You Can Edit Frame by Frame” names control. “Turn Ideas and Photos into Finished Shorts” works for a transformation. These examples illustrate choices, not a formula.
-- Keep general features relevant across audiences. Explain the mechanism and practical benefit before adding optional detail. Omit niche examples and sample prompts used as filler. Distinguish preset customization before generation from later editing and regeneration when supported. Link the final result to the mechanism and remove repeated claims. Verify timing and quality claims before publication.
+- Keep general features relevant across audiences. Explain the mechanism and practical benefit before adding optional detail. Describe the controls that produce the result. Distinguish preset customization before generation from later editing and regeneration when supported. Link the final result to the mechanism and remove repeated claims. Verify timing and quality claims before publication.
 - Open with one short sentence that can stand alone. Add the benefit the heading leaves out, such as avoiding repeated prompt testing. Integrate the obstacle through time saved, cost avoided or a creative possibility. Avoid generic questions and statements about what users need.
 - Develop the benefit through a specific product action. Explain what the technology uses, what it changes and how that helps. Keep the same subject or idea flowing across sentences. Use a separate sentence when control passes from automatic generation to the creator. End on a concrete result or useful choice without repeating the opening. These are writing functions, not a fixed sentence count.
 
@@ -144,7 +151,7 @@ Count each final body independently, including spaces and punctuation, excluding
 
 - Start from scenarios provided by the user or agreed through research. Preserve approved titles exactly and map complementary keywords to each body.
 - Name the specific content the creator wants to produce and the difficulty they face. Identify the confirmed Virash feature or setting that addresses that difficulty, explain how it helps, and state the concrete result the creator can make. A pain point alone or a generic instruction to use Virash is incomplete.
-- Give each title a recognizable output or scenario. Vary natural title structures instead of making every title start with a verb. In the body, connect the creator's need to the relevant feature and its result. Use a specific example or setting when it makes that connection clearer.
+- Give each title a recognizable output or scenario. Vary natural title structures instead of making every title start with a verb. In the body, connect the creator's need to the relevant feature and its result. Show which verified setting or capability solves a problem shared by creators in that category.
 - For a product teaser, for example, connect the need for realistic visuals that fit the brand to product photo input and prompts for lighting, setting, and camera style. Describe the intended polished teaser without guaranteeing exact product fidelity.
 - Keep scenarios distinct. Do not repeat the same link, photo, and generation checklist in every card. Include the input only when it clarifies why that scenario uses it.
 - Avoid abstract imagery, unprovided scene details, and shrinking the scenario beyond confirmed product capability. Do not remove the core point just to hit a character limit; first cut repetition, then rewrite around the missing useful detail.
