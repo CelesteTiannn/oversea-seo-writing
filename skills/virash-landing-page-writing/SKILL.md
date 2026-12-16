@@ -111,6 +111,10 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 
 ### Features
 
+- For five Features, aim for one or two H3s containing the primary keyword, a meaningful part or a natural variant. Also place the exact primary keyword naturally in one or two Feature bodies where it explains the mechanism. Count H3s and bodies separately from H2, Meta and Hero. These are editorial targets, not search engine rules or hard limits. Preserve approved text and avoid forced repetition.
+- Keep the H3 faithful to the full benefit. When customization before generation and editing afterward both matter, signal both in the heading. Put specific controls in the body. The approved fourth H3 for AI Hook Generator is `Custom AI Hooks with Precise Editing` (36 characters). Explain preset adjustments before generation and individual frame edits and regeneration afterward. Reuse the reasoning, not the wording, on other pages.
+- Spread related platform queries across relevant sections. A TikTok hook generator mention in Features can pair with an Instagram hook generator question in FAQ. Use the latest approved terms and separate exact, partial and semantic matches. Do not restore rejected keywords to raise coverage.
+
 - Only the section H2s for Features and Use Cases may vary between a direct question and a statement according to the topic. No forced alternation. This guidance does not apply to individual H3s. The Features H2 should identify the tool’s capabilities and the Use Cases H2 should introduce real applications. Keep Why focused on reasons to choose this tool, Features on its capabilities, Use Cases on audience outcomes and How To on steps. Avoid generic “What You Can Do” headings.
 - Open with a complete benefit, not a fragment or a paraphrase of the heading. Expand in this order: outcome, concrete product action or capability, useful detail/spec, practical creative result.
 - Keep each Feature focused on one core action. Group related specs together; do not repeat the same explanation or editing capability across neighboring cards.
@@ -147,6 +151,7 @@ Count each final body independently, including spaces and punctuation, excluding
 
 ### Use Cases
 
+- Answer the Use Cases H2 directly. Prefer Who when readers are deciding whether the tool fits them. Name the audience in each H3 and add its goal when useful. For What, name an application, format or result. An audience in a Who heading is distinct from an extra label.
 - Default to a heading and paragraph only. Omit Tab labels and audience prefixes unless explicitly requested. A junior draft or CMS field does not establish a writing convention.
 
 - Start from scenarios provided by the user or agreed through research. Preserve approved titles exactly and map complementary keywords to each body.
