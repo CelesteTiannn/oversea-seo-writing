@@ -32,6 +32,7 @@ Use this reference when writing a full product page, reviewing an SEO/GEO plan, 
 - Confirm How To includes every required input and action in interface order. Cards are self-contained and balanced; sequential steps are used only for a genuinely linear workflow.
 - Confirm Use Cases begin with user-approved directions, keep approved titles, map complementary keywords, express distinct user motives, and add detail beyond each title.
 - Confirm FAQs use sentence case, directly answer in the first paragraph, explicitly name Virash or the feature, and add one distinct fact after a blank line. Yes/no answers begin with `Yes.` or `No.`. Separate Virash support from platform terms and legal restrictions; verify changing policies from official sources and give a confirmed alternative action where possible.
+- Check the Bottom CTA heading in isolation. Require a natural match to the main keyword, a meaningful part or a close variant. Record the matched phrase. Generic fragments or occurrences only in the body or button fail. Use a statement or call to action and avoid copying the Hero.
 - Confirm each CTA matches its destination. Use `Download` only for downloads and `Free` only for a verified offer. Do not copy the Hero into the bottom CTA.
 - After a full-page draft, include keyword counts and percentages for exact, partial/semantic, and missing terms, placement for important terms, and a short prioritized list of natural opportunities.
 
