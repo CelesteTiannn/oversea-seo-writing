@@ -51,7 +51,7 @@ Use this skill only for Virash product landing pages and related landing page co
 | Meta Description | 150–160 characters. Define the tool, its key result, and a relevant workflow or difference. Use the exact primary keyword once when required. |
 | Hero H1 | One H1 per page. Keep it aligned with the page's main search intent and SEO Title. |
 | Hero Body | 150–200 characters. Use one or two natural sentences. Include the exact primary keyword when required, show a clear starting point and result, and do not imply a single supported aspect ratio. |
-| Feature Title | 45 characters maximum where possible. Title Case, verb led, no colon or hyphen. Preserve an approved title verbatim, even if it is an explicit exception. |
+| Feature Title | 45 characters maximum where possible. Title Case, varied structures, no colon or hyphen. Preserve an approved title verbatim, even if it is an explicit exception. |
 | Feature Body | 350 characters maximum. No hyphens. Open with one concise standalone benefit sentence, then explain how the product delivers it and add a useful detail or result. |
 | How To card or step | 120 characters maximum per card or step. Usually use three balanced feature cards; use three ordered steps only for a genuinely linear workflow. Make each item self contained. |
 | Use Case title and body | Name the output and its distinguishing quality. Vary title structures. Treat 170–180 characters as a compact layout target only. Allow fuller bodies when needed for clarity unless the page has a hard limit. Count title and body separately, excluding tabs. |
@@ -104,7 +104,7 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 
 ### Features
 
-- Make the Features section heading clearly identify a product feature area. Do not turn it into a use case or squeeze several feature benefits into one section heading. Use a natural action such as `Explore URL to Video Features` when it fits.
+- Name the feature area in the H2. Prefer a simple product name plus Features, such as “Virash’s AI Hook Generator Features”. Keep Why focused on reasons to choose this tool, Features on its capabilities, Use Cases on audience outcomes and How To on steps. Avoid generic “What You Can Do” headings.
 - Open with a complete benefit, not a fragment or a paraphrase of the heading. Expand in this order: outcome, concrete product action or capability, useful detail/spec, practical creative result.
 - Keep each Feature focused on one core action. Group related specs together; do not repeat the same explanation or editing capability across neighboring cards.
 - Make general capabilities clear before giving platform examples. Mention platform names to explain support or format fit, not to imply a general feature is platform specific.
@@ -113,7 +113,9 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 #### Feature titles and body structure
 
 - Before drafting, map every brief annotation to the reader's goal, a verified capability, and a visible or practical result. Give each card a separate purpose. Keep approved wording and flag unsupported claims separately.
-- Use Title Case and a clear verb. Aim for 45 characters or fewer, with no colon or hyphen. Prefer familiar inputs and concrete results. “Recreate Trending Shorts with Your Own Photo” makes the starting material obvious. “Turn Ideas and Photos into Finished Shorts” names the transformation. “Grab Attention with Trending Hooks” expresses the goal beyond customization. Vary verbs and avoid repeating “Create” or “without filming” across headings.
+- Write H3s in Title Case, at most 45 characters, without colons or hyphens. Choose the clearest name for the capability, control or result. Noun phrases, descriptive phrases and action titles are all valid. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
+- “Hooks Tailored to Each Platform” names scope. “Custom Hooks You Can Edit Frame by Frame” names control. “Turn Ideas and Photos into Finished Shorts” works for a transformation. These examples illustrate choices, not a formula.
+- Keep general features relevant across audiences. Explain the mechanism and practical benefit before adding optional detail. Omit niche examples and sample prompts used as filler. Distinguish preset customization before generation from later editing and regeneration when supported. Link the final result to the mechanism and remove repeated claims. Verify timing and quality claims before publication.
 - Open with one short sentence that can stand alone. Add the benefit the heading leaves out, such as avoiding repeated prompt testing. Integrate the obstacle through time saved, cost avoided or a creative possibility. Avoid generic questions and statements about what users need.
 - Develop the benefit through a specific product action. Explain what the technology uses, what it changes and how that helps. Keep the same subject or idea flowing across sentences. Use a separate sentence when control passes from automatic generation to the creator. End on a concrete result or useful choice without repeating the opening. These are writing functions, not a fixed sentence count.
 
@@ -123,7 +125,7 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 - Overcompression removes the mechanism. Cut filler first. For recreation, distinguish key moments and structure used to write a script from motion control used to follow footwork and timing. Do not promise perfect replication.
 - A list of inputs leaves value unclear. Connect text and photos to attainable results, such as cinematic transitions or a studio look without renting equipment.
 - A preset sounds like a gallery. Explain how users bring their character and setting into the opening. Keep later frame editing distinct from preset generation. Mention creator research and update frequency only when confirmed.
-- A generic convenience claim hides the difference between platforms. Give each supported platform a concrete task. Verify availability, installation claims and mobile controls before publication.
+- Distinguish device access from social platform fit. Explain verified differences between web and mobile. For social platforms, describe the available styles, pacing and settings without inventing a separate task or audience preference for each network.
 - Repetition across cards makes the section feel mechanical. Read the titles together, then read only the opening sentences. Each should add a distinct benefit. Use familiar English, natural keyword placement and precise verbs.
 
 #### Acceptance check
