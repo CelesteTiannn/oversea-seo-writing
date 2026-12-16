@@ -200,6 +200,7 @@ Share your take on trending topics while the conversation is still going. Let an
 ### CTA
 
 - Use a short action that accurately describes where the button leads. Reserve `Download` for actual download links and use `Free` only when the offer is confirmed.
+- The Bottom CTA heading itself must naturally include the primary keyword, a distinctive part of it, or a close variant that identifies the page topic. Generic words such as AI or Generator alone do not qualify. Use a statement or call to action, not a question. This is a Virash editorial rule. Do not promise a crawling or ranking benefit.
 - The Bottom CTA can reinforce another angle of the same benefit, but must not copy the Hero wording.
 
 ## AI TikTok Video Generator page exceptions
