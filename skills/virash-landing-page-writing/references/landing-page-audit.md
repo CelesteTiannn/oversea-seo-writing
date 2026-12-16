@@ -27,7 +27,14 @@ Use this reference when writing a full product page, reviewing an SEO/GEO plan, 
 - Verify all title, body, card, and FAQ limits with a script. Scan for em dashes, unnecessary hyphens, forbidden punctuation, accidental HTML entities, and invalid symbols.
 - Confirm the Hero includes the primary keyword when required, keeps the supported input sequence clear, avoids overlapping inputs, and does not contradict supported formats or platform access.
 - For the Features and Use Cases section H2s, allow a question or a statement without forced alternation. Do not apply this check to H3s. Check individual Feature titles for distinct capabilities and Use Case titles for concrete scenarios or outcomes. Remove unrequested Tab labels or audience prefixes from Use Cases. Do not impose an initial verb or a syntax quota. Preserve approved titles.
-- Check that general features stay broadly applicable, that examples add information, and that editing before and after generation is accurately distinguished. Remove duplicate benefits, disconnected final sentences and unsupported claims about speed or outcomes.
+- Check Features and Use Cases for scope before delivery. Revise any failure and recount the affected fields.
+  1. Remove unrequested creative examples, invented scenes and sample prompts.
+  2. Check that no general capability has been narrowed to a single industry or video format.
+  3. Confirm that other creators in the intended category can recognize the same need.
+  4. Read the copy without any requested example. The product value should still be clear.
+  5. Verify that concrete details come from real controls, mechanisms and results.
+  6. Keep the focus on product value. Move lists of creative ideas out of landing page copy.
+- Check that editing before and after generation is accurately distinguished. Remove duplicate benefits, disconnected final sentences and unsupported claims about speed or outcomes.
 - Confirm each Feature starts with a concrete benefit, explains how the product delivers it, and adds a useful fact or result. Related specs belong together. Do not use the same capability as the main point in multiple Features.
 - Confirm How To includes every required input and action in interface order. Cards are self-contained and balanced; sequential steps are used only for a genuinely linear workflow.
 - Confirm Use Cases begin with user-approved directions, keep approved titles, map complementary keywords, express distinct user motives, and add detail beyond each title.
