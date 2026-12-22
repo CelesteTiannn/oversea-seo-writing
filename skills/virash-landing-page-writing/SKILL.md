@@ -27,7 +27,7 @@ Use this skill only for Virash product landing pages and related landing page co
 
 - Map the primary keyword and each approved heading to one reader intent. Give each important term a natural primary home; use related terms only where they fit the module.
 - Prioritize the user's latest keyword table. Use the primary term in SEO Title, H1, Meta Description, Hero, and other agreed high-value placements. Use secondary and scenario terms in the sections that answer their intent.
-- Separate core, broad, scenario, and off-topic or conflicting terms. Do not let high search volume override page fit. Keep terms intended for their own focused pages out of a tool page's main target where they would dilute intent or create cannibalization.
+- For keyword coverage, distinguish exact matches from natural semantic matches. Accept semantic matches for long-tail phrases when they express the same search intent, and report the two categories separately. Separate core, broad, scenario, and off-topic or conflicting terms. Do not let high search volume override page fit. Keep terms intended for their own focused pages out of a tool page's main target where they would dilute intent or create cannibalization.
 - Use exact phrases where natural and semantic variants where they read better. Never stuff keywords or add a term at the expense of a clear sentence.
 - Make every Feature, How To card, and FAQ answer understandable on its own. State the product or feature entity explicitly, lead with the answer or benefit, and make claims precise enough to verify.
 - Check body copy without its heading: name the subject before using pronouns, and make comparison terms clear (for example, write `as easy to follow as the original` only when the original is named).
@@ -45,7 +45,7 @@ Use this skill only for Virash product landing pages and related landing page co
 - Let the heading name the function and the opening sentence name the user benefit. Give every sentence one job; each next sentence should add useful detail, a product action, a spec, or a concrete use.
 - Keep the copy complete and readable before trying to shorten it. Remove repeated ideas and filler first. Avoid report-like transitions, clipped command lists, literary imagery, stiff hypotheticals, vague benefits, promotional clichés, and awkward or invented compounds.
 - Avoid stiff or AI sounding words such as `stage`, `coordinates`, `cohesive`, `effortlessly`, `revolutionary`, and `seamless experience` when a plain verb or concrete result works. Avoid user-rejected wording such as `get-togethers`; do not force trendy or uncommon words into copy.
-- Avoid unnecessary hyphens in copy. Landing page Feature titles, Feature bodies, and FAQ answers should contain no hyphens. Do not use em dashes. Avoid semicolons by default. Do not use a colon in a Feature title.
+- Use the Oxford comma in English lists of three or more items. Preserve conventional hyphenation when it is natural and correct, such as fine-tune. Avoid invented or unnecessary hyphenated compounds, em dashes, and semicolons. Do not use a colon in a Feature title.
 - Avoid `ready-to-share` by default; choose one clear word such as `shareable` or `finished` based on meaning. Use `shareable clip` rather than `finished and shareable clip`.
 - Avoid `scroll-stopping` as an automatic marketing replacement. Describe what the creator can make or change instead.
 - Use `enter a plain text prompt` and name what the user can change. Do not write vague instructions such as `tell Virash` or `shape your TikTok`.
@@ -62,8 +62,8 @@ Use this skill only for Virash product landing pages and related landing page co
 | Meta Description | 150–160 characters. Define the tool, its key result, and a relevant workflow or difference. Use the exact primary keyword once when required. |
 | Hero H1 | One H1 per page. Keep it aligned with the page's main search intent and SEO Title. |
 | Hero Body | 150–200 characters. Use one or two natural sentences. Include the exact primary keyword when required, show a clear starting point and result, and do not imply a single supported aspect ratio. |
-| Feature Title | 45 characters maximum where possible. Title Case, varied structures, no colon or hyphen. Preserve an approved title verbatim, even if it is an explicit exception. |
-| Feature Body | 350 characters maximum. No hyphens. Open with one concise standalone benefit sentence, then explain how the product delivers it and add a useful detail or result. |
+| Feature Title | 45 characters maximum. Title Case and varied structures. Revise any title exceeding the limit, preserving the intended value. |
+| Feature Body | 350 characters maximum. Use conventional hyphenation where appropriate. Open with one concise standalone benefit sentence, then explain how the product delivers it and add a useful detail or result. |
 | How To card or step | 120 characters maximum per card or step. Usually use three balanced feature cards; use three ordered steps only for a genuinely linear workflow. Make each item self contained. |
 | Use Case title and body | Name the output and its distinguishing quality. Vary title structures. Do not impose a 170–180 character target. Keep bodies substantive, explaining the creator's need, relevant capability, how it helps and the result. Respect the maximum character limit confirmed for the current page or template; do not invent a limit. Count title and body separately. Deliver only the title and body unless the user explicitly requests labels. |
 | FAQ question and answer | Sentence case questions. No target or limit for the answer or its first sentence. Avoid hyphens. Open with a short, direct answer. Then add one distinct detail after a blank line. |
@@ -135,7 +135,7 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 #### Feature titles and body structure
 
 - Before drafting, map every brief annotation to the reader's goal, a verified capability, and a visible or practical result. Give each card a separate purpose. Keep approved wording and flag unsupported claims separately.
-- Write H3s in Title Case, at most 45 characters, without colons or hyphens. Choose the clearest name for the capability, control or result. Noun phrases, descriptive phrases and action titles are all valid. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
+- Write H3s in Title Case, at most 45 characters, without colons or unnecessary hyphens. Choose the clearest name for the capability, control or result. Noun phrases, descriptive phrases and action titles are all valid. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
 - “Hooks Tailored to Each Platform” names scope. “Custom Hooks You Can Edit Frame by Frame” names control. “Turn Ideas and Photos into Finished Shorts” works for a transformation. These examples illustrate choices, not a formula.
 - Keep general features relevant across audiences. Explain the mechanism and practical benefit before adding optional detail. Describe the controls that produce the result. Distinguish preset customization before generation from later editing and regeneration when supported. Link the final result to the mechanism and remove repeated claims. Verify timing and quality claims before publication.
 - Open with one short sentence that can stand alone. Add the benefit the heading leaves out, such as avoiding repeated prompt testing. Integrate the obstacle through time saved, cost avoided or a creative possibility. Avoid generic questions and statements about what users need.
@@ -152,7 +152,7 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 
 #### Acceptance check
 
-Count each final body independently, including spaces and punctuation, excluding headings, Markdown and count annotations. **350 characters is the maximum, not a target.** Use no hyphens in bodies. Rephrase naturally instead of removing required punctuation. Check heading length separately and display both counts. Confirm every supported brief point survives the edit, each claim has evidence, and the reader can explain the benefit, mechanism and result. Revise and recount any failed field.
+Count each final body independently, including spaces and punctuation, excluding headings, Markdown and count annotations. **350 characters is the maximum, not a target.** Use standard hyphenation where it is natural and grammatically appropriate. Check heading length separately and display both counts. Confirm every supported brief point survives the edit, each claim has evidence, and the reader can explain the benefit, mechanism and result. Revise and recount any failed field.
 
 ### How To
 
@@ -261,7 +261,7 @@ Before handoff, check the page from top to bottom:
 3. Are product facts and limits current, specific, and supported?
 4. Does each sentence add a distinct piece of information? Are Features, Use Cases, How To, and FAQs complementary?
 5. Is the voice familiar, active, and natural, without awkward compounds, clichés, fragments, or overloaded lists?
-6. Are all character and word limits verified, required counts included, and punctuation/zero hyphens rules respected?
+6. Are all character and word limits verified, required counts included, and punctuation and conventional hyphenation rules respected?
 7. Are CTAs accurate and do FAQ answers distinguish product behavior from external rules?
 
 For the detailed wording and technical checks, use `references/landing-page-audit.md` before calling a full audit complete.
