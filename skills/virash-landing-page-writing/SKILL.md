@@ -154,6 +154,16 @@ Count each final body independently, including spaces and punctuation, excluding
 
 ### Use Cases
 
+#### Use Cases revision and acceptance checklist
+
+- Before editing, read the latest approved copy, user annotations, product facts and the current keyword report. Map each requested change to its card. Preserve approved wording, headings, scenarios and selling points unless the user requests a change. Make the smallest effective edit and review the before and after.
+- For each card identify its audience and content goal, a specific shared pain point, the verified product capability and how it addresses that pain, and the concrete output or benefit. Use this as a logic check, not a mandatory sentence template. Vary natural sentence structures and give each card a distinct purpose.
+- Describe what the product enables and the result. Avoid turning a Use Case into step-by-step instructions. Mention an input or setting when it explains the capability, without making the paragraph a How To.
+- Follow the user's stated scenario and product mechanism precisely. Do not narrow a broad scenario to one example, invent an audience goal, add a sponsored context, or substitute another feature or workflow. Confirm product claims and avoid guarantees beyond evidence.
+- Use keywords from the approved, data-backed report. Place relevant phrases naturally without keyword stuffing, forced grammar or rewriting approved content solely to fit a keyword. Distinguish verified keywords from ordinary descriptive phrases. Keep user-approved titles intact.
+- Check idiomatic English, clear cause and effect, appropriate tone, substantive but concise wording, and the current page's confirmed length limits. Avoid vague benefits, repetitive claims, unsupported claims and prohibited phrasing. Verify the requested changes and confirm unrelated material remains intact before delivery.
+
+
 - Answer the Use Cases H2 directly. Prefer Who when readers are deciding whether the tool fits them. Name the audience in each H3 and add its goal when useful. For What, name an application, format or result. An audience in a Who heading is distinct from an extra label.
 - Default to a heading and paragraph only. Omit Tab labels and audience prefixes unless explicitly requested. A junior draft or CMS field does not establish a writing convention.
 
