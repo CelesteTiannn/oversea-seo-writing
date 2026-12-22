@@ -41,7 +41,7 @@ The value statements are positioning, not verified quantitative savings or guara
 - It references the source clip's content, pacing, and structure and generates a script with the video. Avoid implying a frame accurate copy or guaranteed viral results.
 - Explain the low-friction benefit without a benefits pile: the reference link and uploaded person's photo help create a new clip, so the creator need not write a long prompt, prepare a voiceover, reshoot, or have editing skills. Keep these details when Feature 1 owns this benefit; avoid repeating details covered in later Features.
 - If the reference is longer than 30 seconds, the first 30 seconds are used. This is a reference input rule, not the output duration limit.
-- Payment happens before generation. The user can preview the generated result after generation, edit frames in chat, then export. Never promise a free preview before payment or generation.
+- After generation, users can preview the result, edit frames in chat, then export. Do not claim a free preview before generation.
 - For current UI validation text, retain exact punctuation: `Paste a video link.` / `Add your photo.` / `Add your photo and paste a video link.`
 
 ## Reusable writing patterns
