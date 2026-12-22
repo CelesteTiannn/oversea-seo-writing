@@ -29,6 +29,9 @@ Use this skill only for Virash product landing pages and related landing page co
 
 ## Voice and editing rules
 
+- Do not use “studio-quality”. Avoid hyphenating two nouns to form an adjective in landing page copy. Use natural wording instead.
+
+
 - Write warm, direct, semi-formal English for a broad audience. Prefer familiar words, active voice, specific subjects, precise verbs, and visible results.
 - If a creator phrase or usage pattern is unfamiliar, check current examples from creator communities such as Reddit or X, or search the web. Do not guess and pass an uncommon phrase off as natural.
 - Let the heading name the function and the opening sentence name the user benefit. Give every sentence one job; each next sentence should add useful detail, a product action, a spec, or a concrete use.
