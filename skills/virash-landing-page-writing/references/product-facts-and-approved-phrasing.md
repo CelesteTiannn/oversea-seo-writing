@@ -8,6 +8,18 @@ Use this as a starting reference for Virash landing pages. These notes reflect t
 - Its audience also includes UGC creators, brand social teams, ecommerce content teams, digital marketing creators, small social agencies, and independent brands.
 - Present Virash as a creative product with supported workflows, not as a generic video editing tool. Explain how the user can create, adapt, or control content and what they get.
 
+## Fashion content formats and audience value
+
+These are shared content directions, not separate landing pages or account types. Formats and durations are approximate editorial examples, not product capability limits. Verify live feature availability and output specifications before making public claims.
+
+| Content format | Target users | Common tasks | User value | Typical format | Examples |
+| --- | --- | --- | --- | --- | --- |
+| Fashion Reels & Lifestyle UGC | Fashion creators and lifestyle creators | Regular social updates, outfit sharing and trend participation | Reduce repetitive shooting and keep producing content with a personal style | 9:16, approximately 5–15 seconds | OOTD, Outfit Transition, GRWM, Style Diary |
+| Product Stories | Fashion UGC creators, independent creatives and small brands | Fashion product showcases, brand recommendations and creative product content | Turn everyday products into visually appealing social content that supports product discovery | 9:16, approximately 10–20 seconds | Product Reveal, Styled Product, Lifestyle Product Story |
+| Fashion Mini Films | Independent fashion creators, AI artists and fashion creatives | Original concepts, personal portfolios and brand creative pitches | Explore fashion ideas that traditionally required a production team at an individually manageable cost | 9:16 or 16:9, approximately 15–30 seconds | Cinematic Story, Concept Film, Fashion Campaign Film |
+
+The value statements are positioning, not verified quantitative savings or guaranteed commercial outcomes. The examples name content formats; do not invent individual scenes or describe unsupported workflows.
+
 ## Confirmed capability areas to check before quoting
 
 - Creation can start from an idea, text prompt, script, photo, supported video URL, or viral template. Do not stack overlapping input types in one sentence.
