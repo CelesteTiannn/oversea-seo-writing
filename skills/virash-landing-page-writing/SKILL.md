@@ -7,6 +7,12 @@ description: Write and revise Virash SEO/GEO product landing pages. Use for SEO 
 
 Use this skill only for Virash product landing pages and related landing page copy reviews. For Blog articles, use `skills/virash-blog-writing/SKILL.md`; do not apply Blog-only structures such as its default two-step How To to a product page.
 
+## Structure first workflow
+
+- For each landing page section or substantive new section rewrite, first present a concise bullet outline for the user to review. Adapt the bullets to the section. For applicable cards, cover audience and goal, content or pain point, confirmed product capability, concrete benefit, keyword placement and any proposed order or overlap. Include the intended heading direction where useful.
+- Stop before drafting or replacing customer-facing copy for that section and wait for the user's explicit confirmation and refinements. Revise the outline as requested. Proceed to prose only when the user confirms the structure or explicitly authorizes writing the copy. Prior approval for one section does not automatically approve another.
+- After confirmation, write to the approved structure, preserve the user's decisions, and perform the section's ordinary product, language, keyword, length and structure checks. For a narrow, explicitly requested edit to existing approved copy, make the requested edit directly unless the user asks for an outline or the edit requires a new structure. The user's explicit instructions take precedence.
+
 ## Before drafting or revising
 
 1. Read the current project `AGENTS.md`. Reopen the complete current Library copywriting guide and GEO guide. Consult the competitor report for AI TikTok Video Generator pages and related work. Do not rely on a conversation summary when current source files are required.
