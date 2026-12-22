@@ -27,11 +27,11 @@ The value statements are positioning, not verified quantitative savings or guara
 - Plain text prompts can edit frames. Name what the user can change, such as lighting, objects, camera movement, or transitions, only when confirmed for the relevant tool.
 - Virash supports detailed visual consistency, including faces, outfits, and fingernails. Keep the claim plain and specific.
 - Virash supports native audio and video generation, including natural voices and environmental or movement sounds. Do not describe this as a separate TTS track unless the current product confirms that workflow.
-- Privacy statements in the durable product guide include not tracking user data and not using personal information or generated results to train AI. Reconfirm current approved wording before public use.
+- Confirmed privacy position: uploaded photos are not used to train public AI models, and personal information and generated content are not used to train AI models.
 - Do not make blanket copyright or ownership guarantees that the product requirements do not support. When real people appear in public content, follow current privacy/consent wording and applicable platform rules.
 - Viral templates can be customizable and free where confirmed. Do not generalize `free` to the entire product or claim unlimited generations.
-- AI Influencer Studio specifications have included 30+ languages, 30+ voices, and 500+ preset Looks. Confirm feature availability, counts, and the public wording before using them.
-- Influencer Community, user template creation, full persona customization, and social publishing have roadmap aspects. Do not present roadmap details as live features without release confirmation.
+- AI Influencer supports 30+ languages and 30+ AI voices, confirmed by the user. A 500+ preset Looks figure has also appeared in earlier specifications and requires current confirmation.
+- Influencer Community is live, confirmed by the user. User template creation, full persona customization, and social publishing have roadmap aspects and require release confirmation.
 - Other named tools have distinct roles: `Recreate Video` uses an existing influencer identity or AI actor to make a trend version; `Clone ID` can transfer an influencer identity into a reference image; `Generate Everything` creates a full video. Confirm their current UI and inputs before describing steps, and do not mix their workflows with URL to Video.
 - Use official product names as shown in the current interface, including `Virash`, `Viral Reel Agent`, `URL to Video`, `Recreate Video`, `Image to Video` / `Photo to Video`, `Generate Everything`, and `Viral Presets`. Do not invent alternate tool names or blur separate workflows.
 
