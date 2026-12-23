@@ -1,6 +1,6 @@
 ---
 name: virash-landing-page-writing
-description: Write and revise Virash SEO/GEO product landing pages. Use for SEO metadata, Hero, Features, How To cards, Use Cases, FAQs, bottom CTAs, keyword audits, or copy and GEO reviews for Virash tools.
+description: Automatically use for Virash website product or feature landing page work, including writing, revising, polishing, proofreading, translating, auditing, keyword mapping or QA for SEO Title, Meta Description, Hero, Features, Use Cases, How To, FAQ, user reviews, or bottom CTA. Use when the user refers to a current Virash landing page, guide, or prior draft, even without naming this skill. For blogs use the blog writing skill instead.
 ---
 
 # Virash Landing Page Writing
@@ -17,11 +17,31 @@ Use this skill only for Virash product landing pages and related landing page co
 
 ## Before drafting or revising
 
-1. Read the current project `AGENTS.md`. Reopen the complete current Library copywriting guide and GEO guide. Consult the competitor report for AI TikTok Video Generator pages and related work. Do not rely on a conversation summary when current source files are required.
+1. Read the current project `AGENTS.md` when applicable, this skill's global rules, the latest requested page or user-provided draft, and relevant product facts. Use the current Library guide `Virash-SEO-GEO-写作手册-合并版.md` (library file ID `libfile_d9eba10abeb08191b0f60c10a3a38b3a`) selectively via its contents or find/read, following the section map below. Do not rely on a conversation summary for facts that need the current source. For a full-page draft, cross-module revision or final audit, cover all applicable sections and the complete six-point acceptance check; targeted reads must not omit checks relevant to the request.
 2. If the task asks for competitor research or a keyword gap study, also use `skills/seo-competitor-research/SKILL.md`; keep the writing skill focused on turning an approved strategy into page copy.
 3. Check the current product requirements, live interface, or approved facts for every feature, limit, price, release status, platform, and CTA. Treat roadmap items as unavailable until confirmed live. Use the durable product guide when a competitor report conflicts with confirmed product facts.
 4. Start from the user's latest draft and preserve approved titles, wording, page intent, facts, and required keywords. Identify the reader, query intent, main benefit, product action, and result before editing. Do not over-compress a paragraph until its action, object, cause, or benefit becomes unclear.
 5. Read the adjacent modules together before delivery. Keep Features, Use Cases, How To, and FAQ complementary instead of repeating the same specs or steps.
+
+## Guide directory and selective reading
+
+Start with this skill's global workflow, voice rules and current task context. Read current Library source sections using their headings, not fixed line numbers. The guide's later updates may modify earlier rules, so search the full guide for task-relevant terms and also check the latest relevant updates before relying on a subsection. When rules conflict, apply the user's latest explicit direction, then the latest applicable guide rule. Record gaps rather than silently guessing.
+
+| Task | Read in this skill | Library guide headings to find |
+| --- | --- | --- |
+| All writing or review | Structure first workflow, Before drafting or revising, Voice and editing rules | 1.1, 2.1, 3.1–3.4, 最新确认：英文格式、关键词与产品口径; check product facts and current page |
+| SEO Title or Meta | SEO Title and Meta Description, SEO and GEO planning | 4.1, 4.2 Part 1, 4.5, 4.6 |
+| Hero and its button | Hero, Selecting the Meta and Hero promise | 4.1, 4.2 Part 2, 4.5 |
+| Features | Features including structure and acceptance | 4.1, 4.2 Part 3, 4.3, 各模块内容逻辑验收 |
+| How To | How To | 4.1, 4.2 Part 4, 4.3 |
+| Use Cases | Use Cases and revision checklist | 4.1, 4.2 Part 5, 4.3 Use Cases：本轮复盘与执行规则, Use Cases 修改与验收标准; relevant product scenarios |
+| FAQ | FAQ | 4.1, 4.2 Part 6, 4.3 FAQ 与 CTA; product and privacy facts relevant to the question |
+| Bottom CTA | CTA | 4.1, 4.2 Part 7, 4.3 FAQ 与 CTA, 4.5 |
+| Keyword research or coverage | SEO and GEO planning | 1.2, 1.4, 4.6 and 最新确认：英文格式、关键词与产品口径; use the current approved keyword report |
+| Full-page draft or acceptance | All applicable modules and Final review; references/landing-page-audit.md when relevant | 1.3, 2, 3, 4, 5, 8 and all applicable later updates; current product facts and approved keyword report |
+| Visual briefs or asset names | Optional supporting deliverables | 6.1–6.2 |
+
+Treat reference reports, page-specific exceptions and product facts as task-specific. For competitor research use its separate research skill. Full document reading remains appropriate where the task, unresolved conflicts, or user explicitly requires it. This directory is a navigation aid, not a replacement for the authoritative text.
 
 ## SEO and GEO planning
 
