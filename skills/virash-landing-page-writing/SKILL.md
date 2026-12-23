@@ -18,7 +18,7 @@ Use this skill only for Virash product landing pages and related landing page co
 ## Before drafting or revising
 
 1. Read the current project `AGENTS.md` when applicable, this skill's global rules, the latest requested page or user-provided draft, and relevant product facts. Use the current Library guide `Virash-SEO-GEO-写作手册-合并版.md` (library file ID `libfile_d9eba10abeb08191b0f60c10a3a38b3a`) selectively via its contents or find/read, following the section map below. Do not rely on a conversation summary for facts that need the current source. For a full-page draft, cross-module revision or final audit, cover all applicable sections and the complete six-point acceptance check; targeted reads must not omit checks relevant to the request.
-2. For competitor research or a keyword gap study, follow the competitor research workflow below. If a separate research skill is available, use it as additional guidance, without making its availability a prerequisite.
+2. For competitor research or keyword discovery, use `skills/seo-competitor-research/SKILL.md`. Receive the resulting user-reviewed Page and keyword table as inputs to this writing workflow.
 3. Check the current product requirements, live interface, or approved facts for every feature, limit, price, release status, platform, and CTA. Treat roadmap items as unavailable until confirmed live. Use the durable product guide when a competitor report conflicts with confirmed product facts.
 4. Start from the user's latest draft and preserve approved titles, wording, page intent, facts, and required keywords. Identify the reader, query intent, main benefit, product action, and result before editing. Do not over-compress a paragraph until its action, object, cause, or benefit becomes unclear.
 5. Read the adjacent modules together before delivery. Keep Features, Use Cases, How To, and FAQ complementary instead of repeating the same specs or steps.
@@ -41,15 +41,11 @@ Start with this skill's global workflow, voice rules and current task context. R
 | Full-page draft or acceptance | All applicable modules and Final review; references/landing-page-audit.md when relevant | 1.3, 2, 3, 4, 5, 8 and all applicable later updates; current product facts and approved keyword report |
 | Visual briefs or asset names | Optional supporting deliverables | 6.1–6.2 |
 
-Treat reference reports, page-specific exceptions and product facts as task-specific. For competitor research use the workflow below, supplemented by a separate research skill if available. Full document reading remains appropriate where the task, unresolved conflicts, or user explicitly requires it. This directory is a navigation aid, not a replacement for the authoritative text.
+Treat reference reports, page-specific exceptions and product facts as task-specific. For competitor research use `skills/seo-competitor-research/SKILL.md`; this writing skill consumes its report. Full document reading remains appropriate where the task, unresolved conflicts, or user explicitly requires it. This directory is a navigation aid, not a replacement for the authoritative text.
 
-## Competitor research workflow
+## Research handoff
 
-- Input: use the competitor website or specific page links provided by the user. If the user has not sent the links yet, wait for them before analyzing those competitors; do not fabricate or silently substitute sites. Additional discovery is optional and follows the user's request.
-- Inspect the relevant full landing pages, not just the hero. Cover available SEO metadata and hero, Features, Use Cases, How To, customer reviews or social proof, FAQ and CTAs. If a section is absent or inaccessible, record that clearly. For each competitor distinguish observed page content, citations or links, and your own analysis.
-- Compare positioning, target audiences, benefits, product mechanisms, page structure and scenario coverage. Provide practical recommendations for the Virash feature landing page, including where each recommendation belongs (for example Hero, a specific Feature, Use Case, How To, FAQ or CTA). Keep the user's current product positioning and verified capabilities separate from competitor claims.
-- Recommend relevant primary, secondary, scenario and platform keywords. Use verified data when available, identify source, market and date, and separate search volume (SV), keyword difficulty (KD), missing data and semantic coverage. Never invent SV or KD; follow the user's current keyword-table requirements and include precise suggested placement within the landing page.
-- Deliver the research as a native ChatGPT Page saved in the user's Library or requested Space, using the Page workflow. Do not produce Word or PDF by default. Honor any later explicit request for another format. Include competitor source links and disclose inaccessible sections or unavailable metrics.
+For competitor, market, keyword discovery, SV/KD research, and research reports, use `skills/seo-competitor-research/SKILL.md`. This writing skill consumes the latest user-approved research Page and keyword table to plan copy and perform final coverage QA. Do not duplicate or independently maintain the research methodology here. If no approved report is available, identify the gap and run the research skill when that work is requested. Respect the user's explicit task scope.
 
 ## SEO and GEO planning
 
