@@ -276,6 +276,17 @@ For reusable product facts and approved URL to Video phrasing, consult `referenc
 
 For the complete landing page editorial and GEO implementation audit, use `references/landing-page-audit.md`.
 
+## Revision fidelity, titles, and scenario differentiation
+
+- Treat the user's latest supplied final text as canonical. Preserve its approved titles, wording, order, and product claims; do not silently restore older alternatives or turn an approval into permission to rewrite. Flag a material language issue separately before proposing any change.
+- Before writing from an approved outline, map every benefit, capability, useful detail, result, keyword, audience, and explicit correction to its intended card. After drafting, compare the copy against the outline and annotations; fix missing or substituted mechanisms and results before delivery. A character count cannot replace this check.
+- For Features, follow benefit → concrete product capability → useful detail → practical result. Favor substantive bodies; 300–350 characters can be a working aim where the content supports it, not a mandatory minimum. The hard maximum remains 350. Never pad or omit a confirmed point to hit a target.
+- Match headings to their section: Features H2 introduces the tool's abilities; Use Cases H2 introduces applications or outputs. Name a specific capability or result in each H3; balance keywords, natural idiomatic language, a vivid result, and the 45-character Feature limit. Vary phrasing and, where suitable, use two short sentences. Avoid articles that add no value, empty qualifiers such as “next”, and vague familiarity or shareability when a clearer user goal such as consistency, reuse, speed, or trend participation is available.
+- In each card, ensure the opening, mechanism, and ending do different jobs. Explain a causal link only when it follows from the feature; make standalone capabilities separate sentences when needed. Do not repeat avoiding a shoot as a catchall benefit across neighboring cards. For interactive product scenes, distinguish richer, realistic product presentation and audience understanding from unsupported promises of higher conversion.
+- For Use Cases, identify a distinct audience goal, specific obstacle, relevant supported capability, and concrete result for each card. A case may combine multiple Features: explain how a user applies them without recasting the copy as instructions. Generalize examples into shared needs unless a specific example is requested; give a priority audience its own scenario when the user chooses it.
+- Avoid invented English phrases, vague claims and misleading category terms. Do not use “cinematic flair” to describe an entirely cinematic look; do not use “mainstream languages” as an unverified coverage claim. Preserve accurate natural wording such as “in focus”. Use “Clothes Swap” when naming the confirmed product feature; do not infer other products' capabilities or names.
+- When requested after a revision, provide a compact focus table mapping each Feature to capability and user value, and each Use Case to its distinct pain point, product mechanism, and tangible output. Include the current approved text, preserve order unless the user changes it, and count the English fields independently.
+
 ## Final review
 
 Before handoff, check the page from top to bottom:
