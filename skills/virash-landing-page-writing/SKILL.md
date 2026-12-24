@@ -1,6 +1,6 @@
 ---
 name: virash-landing-page-writing
-description: Automatically use for Virash website product or feature landing page work, including writing, revising, polishing, proofreading, translating, auditing, keyword mapping or QA for SEO Title, Meta Description, Hero, Features, Use Cases, How To, FAQ, user reviews, or bottom CTA. Use when the user refers to a current Virash landing page, guide, or prior draft, even without naming this skill. For blogs use the blog writing skill instead.
+description: Automatically use for Virash website product or feature landing page work, including writing, revising, polishing, proofreading, translating, auditing, keyword mapping or QA for SEO Title, Meta Description, Hero, Features, Use Cases, How To, FAQ, user reviews, bottom CTA, or 图片提需表文案 (bilingual image request copy). Use when the user refers to a current Virash landing page, guide, or prior draft, even without naming this skill. For blogs use the blog writing skill instead.
 ---
 
 # Virash Landing Page Writing
@@ -270,6 +270,12 @@ For reusable product facts and approved URL to Video phrasing, consult `referenc
 
 ## Optional supporting deliverables
 
+### Bilingual copy for image requests
+
+When the user asks for “图片提需表文案”, “图片提需表”, or the corresponding image-request text, use the user's current finalized copy and preserve the exact English and requested order. Output a two-column table: **English Copywriting** contains the complete original English title and body, and **中文翻译** contains the complete Chinese translation of that title followed by a concise Chinese summary of its body. Put each item’s title and body together in the same cell and on the same row; use line breaks for readability. If Hero is requested, list it before the applicable cards and include its existing CTA with Chinese translation. For Features, Use Cases and How To, include the H3/card title and body only; omit section-level H1/H2 and standalone section-title rows unless explicitly requested. Include only the requested sections. Do not translate the entire English body unless the user asks, and do not silently rewrite final English. This is a bilingual copy table, not a visual design brief; give six-field briefs or write to a design sheet only when separately requested.
+
+
+
 - For landing page visual design briefs, use the project's six required Chinese fields: 核心目的、构图与展示形式、主体与动态细节、轻量 UI / 功能提示元素、场景与光影氛围、Don'ts.
 - For landing page asset names, map Hero/Header images to SEO Title, Feature images to Feature Title, and How To images to Step/Method Title. Remove illegal filename characters, replace spaces with single hyphens, and keep names readable.
 - For technical GEO implementation reviews, consult the current guide. Separate copy recommendations from implementation checks such as heading hierarchy, server rendering, bot access, Schema, and genuine content refreshes. Do not claim that a copy edit implements these technical changes.
@@ -277,6 +283,11 @@ For reusable product facts and approved URL to Video phrasing, consult `referenc
 For the complete landing page editorial and GEO implementation audit, use `references/landing-page-audit.md`.
 
 ## Revision fidelity, titles, and scenario differentiation
+
+- Keep the approved outline and audience focus intact in the final copy; compare feature mechanism, useful detail, benefit, and order line by line. Do not trade natural meaning or a concrete benefit for a target count, a keyword, or a shorter sentence. Use clear idiomatic subjects and natural prepositions, and check pronouns, parallelism, product names, and subject–verb agreement.
+- Map semantic coverage separately from exact whole-phrase matching and ordinary singular/plural variants. Use a transparent denominator, avoid counting nested matches as separate placements, and never present an estimated semantic match as a verified search result or ranking. Mark data source, market, date and missing values. Once a user supplies a newer draft, recheck that actual text; never report discarded suggestions as present.
+- Keep SEO Title aligned to the broad main tool intent; the Hero can focus on the user-approved, more specific audience or outcome. Avoid importing a competing broad topic merely to use a keyword, and avoid treating every generic related phrase as proven cannibalization. Favor clear distinctions between virtual people and AI models when ambiguity matters.
+- For FAQs, make the first sentence directly answer the actual question and support it with relevant specific details. For yes/no questions start with Yes. or No. Do not turn related capabilities into disconnected product-name lists. Explain how the avatar is used, using the confirmed workflows, and distinguish video interactions with products from real-time conversation. Use exact current policy and approved product facts for rights and privacy claims.
 
 - Treat the user's latest supplied final text as canonical. Preserve its approved titles, wording, order, and product claims; do not silently restore older alternatives or turn an approval into permission to rewrite. Flag a material language issue separately before proposing any change.
 - Before writing from an approved outline, map every benefit, capability, useful detail, result, keyword, audience, and explicit correction to its intended card. After drafting, compare the copy against the outline and annotations; fix missing or substituted mechanisms and results before delivery. A character count cannot replace this check.
