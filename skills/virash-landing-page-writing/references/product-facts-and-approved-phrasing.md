@@ -29,6 +29,7 @@ The value statements are positioning, not verified quantitative savings or guara
 - Virash supports native audio and video generation, including natural voices and environmental or movement sounds. Do not describe this as a separate TTS track unless the current product confirms that workflow.
 - Confirmed privacy position: uploaded photos are not used to train public AI models, and personal information and generated content are not used to train AI models.
 - Do not make blanket copyright or ownership guarantees that the product requirements do not support. When real people appear in public content, follow current privacy/consent wording and applicable platform rules.
+- Virash presets are created and carefully selected by designers, as confirmed by the user. Describe their design quality and styling with this support; do not generalize the claim to other assets or invent a specific design process.
 - Viral templates can be customizable and free where confirmed. Do not generalize `free` to the entire product or claim unlimited generations.
 - AI Influencer supports 30+ languages and 30+ AI voices, confirmed by the user. A 500+ preset Looks figure has also appeared in earlier specifications and requires current confirmation.
 - Influencer Community is live, confirmed by the user. User template creation, full persona customization, and social publishing have roadmap aspects and require release confirmation.
