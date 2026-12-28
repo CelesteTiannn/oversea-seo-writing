@@ -139,6 +139,9 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 
 ### Generality and specificity in Features and Use Cases
 
+- For Virash fashion pages, keep fashion brands, influencers, and marketing agencies in scope unless the current brief specifies otherwise. A card can address one audience when the brief assigns it. Do not assume all readers run professional shoots, cast models, or produce lookbooks.
+- Before revising, record the approved task, outcome, required terms, and exact text under review for each card. Edit only the marked text and any wording that must change for coherence. Compare with the brief and previous page before delivery. Preserve approved language and remove recycled openings from other pages.
+- Test causal claims by asking what the tool changes and why the result follows. If “helps,” “allows,” or “makes it easier” hides a missing link, explain the mechanism in plain language. Keep the requested benefit, including the specific cost or time saved. Do not imply guaranteed results.
 - Keep general Features useful across the industries and formats the capability supports. Each Use Case addresses a shared task or difficulty across its intended creator category. Respect any narrower scope the user specifies.
 - Make the copy specific through the actual obstacle, verified feature or setting, how it works and the resulting improvement. When a paragraph feels thin, restore missing mechanisms, controls or benefits. Never pad it with an example.
 - Unless the user explicitly asks to include one, omit individual creative examples, invented plots, props, character actions and sample prompts. Extract the common need and product value from illustrative material supplied in a brief. Preserve approved copy and explicitly requested examples.
@@ -158,6 +161,8 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 
 #### Feature titles and body structure
 
+- For visual capabilities, another valid structure is finished effect → verified capability → observable detail. Keep all three at the same scope. The detail should show the effect under the conditions named in the opening. A practical result explains what the reader can now see, control, or avoid repeating.
+- Test whether the benefit still holds for the intended audiences after removing invented props and workflows. Restore the product mechanism if the claim becomes vague. Keep distinct benefits separate, such as reusing a saved design to save setup time and preserving facial details to reduce visual changes.
 - Before drafting, map every brief annotation to the reader's goal, a verified capability, and a visible or practical result. Give each card a separate purpose. Keep approved wording and flag unsupported claims separately.
 - Write H3s in Title Case, at most 45 characters, without colons or unnecessary hyphens. Choose the clearest name for the capability, control or result. Noun phrases, descriptive phrases and action titles are all valid. Vary the structure across the set. Never require an initial verb or reject a clear noun phrase. Preserve approved headings.
 - “Hooks Tailored to Each Platform” names scope. “Custom Hooks You Can Edit Frame by Frame” names control. “Turn Ideas and Photos into Finished Shorts” works for a transformation. These examples illustrate choices, not a formula.
@@ -188,6 +193,9 @@ Count each final body independently, including spaces and punctuation, excluding
 
 #### Use Cases revision and acceptance checklist
 
+- Check that the H3, opening, mechanism, and closing all answer the same user task. Reject a draft if a related use has displaced the brief. For AI Human Generator, designing a fashion model centers on choosing the person and styling to express an aesthetic efficiently. Showing one garment on several people is a separate try-on scenario.
+- Preserve the reason each audience cares. A brand presenter can reduce filming costs. A reusable AI actor gives each clip the same saved identity, reducing the need to regenerate mismatched scenes. A digital twin lets someone deliver a talking head video when they cannot or prefer not to appear on camera. Use these distinctions for this page only.
+- Check the closing against the original obstacle. Remove new assumptions about budgets, deliverables, or production steps. Keep search terms such as “series” when requested, even if a more figurative headline sounds catchier.
 - Before editing, read the latest approved copy, user annotations, product facts and the current keyword report. Map each requested change to its card. Preserve approved wording, headings, scenarios and selling points unless the user requests a change. Make the smallest effective edit and review the before and after.
 - For each card identify its audience and content goal, a specific shared pain point, the verified product capability and how it addresses that pain, and the concrete output or benefit. Use this as a logic check, not a mandatory sentence template. Vary natural sentence structures and give each card a distinct purpose.
 - Describe what the product enables and the result. Avoid turning a Use Case into step-by-step instructions. Mention an input or setting when it explains the capability, without making the paragraph a How To.
