@@ -196,6 +196,20 @@ Each proposed heading must pass at least five of the seven criteria before it is
 
 #### Acceptance check
 
+Before delivering or revising Feature bodies, evaluate each card against all eight checks:
+
+1. Opening benefit: the first sentence stands alone, gives a specific reader benefit, and does not restate the heading.
+2. Product mechanism: explain what Virash does and how the capability delivers that benefit.
+3. Useful detail: retain the confirmed control, specification, or detail assigned to that card.
+4. Practical result: end with a concrete benefit or choice that follows from the mechanism.
+5. Information progression: give each sentence a distinct role, connect the ideas naturally, and avoid a list of disconnected actions.
+6. Outline and section roles: check each card against the user's approved capabilities and benefits. Keep Features distinct from one another and from Use Cases.
+7. English and limits: use natural English, supported claims, natural keyword placement, and independently checked heading and body character counts.
+8. Benefit deduplication: within a card, avoid restating the opening benefit in the ending. Across cards, avoid repeatedly concluding with the same benefit, such as saving time or avoiding filming. Give each card its own relevant value.
+
+If an assigned capability or benefit is absent, a product claim is unsupported, or the cause and result do not connect, revise before delivery. Apply all eight checks to each card; do not treat a numerical score as a substitute for fixing a substantive failure.
+
+
 Count each final body independently, including spaces and punctuation, excluding headings, Markdown and count annotations. **350 characters is the maximum, not a target.** Use standard hyphenation where it is natural and grammatically appropriate. Check heading length separately and display both counts. Confirm every supported brief point survives the edit, each claim has evidence, and the reader can explain the benefit, mechanism and result. Revise and recount any failed field.
 
 ### How To
