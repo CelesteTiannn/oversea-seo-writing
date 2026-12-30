@@ -149,6 +149,21 @@ Use this CTA when the button opens the creation flow. Keep the reference photo a
 
 ### Features
 
+### Features H2 quality check
+
+Before presenting a Features H2, assess all seven criteria against the current section:
+
+1. Section clarity: readers can tell that the section introduces product capabilities.
+2. Semantic fit: the subject and its modifiers form a meaningful, natural claim. An avatar can speak; features cannot.
+3. Coverage: the heading can introduce the whole approved set of features without reducing it to one card.
+4. Value: add a specific, appealing benefit beyond a bare “Features” label.
+5. Page relevance: reflect the actual product and the user's task rather than a generic promise transferable to an unrelated page.
+6. Natural English: read the entire heading as idiomatic marketing copy, without forcing a keyword or awkward construction.
+7. Accuracy: the stated value and scope are supported by the actual feature set and verified product facts.
+
+Each proposed heading must pass at least five of the seven criteria before it is shown. Semantic fit, natural English, and accuracy are mandatory passes. Revise or discard a candidate that fails any mandatory criterion, regardless of its total score. Apply the user's latest approved structure and preferences when assessing relevance, coverage, and value. Do not output scores unless requested.
+
+
 - For five Features, aim for one or two H3s containing the primary keyword, a meaningful part or a natural variant. Also place the exact primary keyword naturally in one or two Feature bodies where it explains the mechanism. Count H3s and bodies separately from H2, Meta and Hero. These are editorial targets, not search engine rules or hard limits. Preserve approved text and avoid forced repetition.
 - Keep the H3 faithful to the full benefit. When customization before generation and editing afterward both matter, signal both in the heading. Put specific controls in the body. The approved fourth H3 for AI Hook Generator is `Custom AI Hooks with Precise Editing` (36 characters). Explain preset adjustments before generation and individual frame edits and regeneration afterward. Reuse the reasoning, not the wording, on other pages.
 - Spread related platform queries across relevant sections. A TikTok hook generator mention in Features can pair with an Instagram hook generator question in FAQ. Use the latest approved terms and separate exact, partial and semantic matches. Do not restore rejected keywords to raise coverage.
