@@ -196,7 +196,7 @@ Each proposed heading must pass at least five of the seven criteria before it is
 
 #### Acceptance check
 
-Before delivering or revising Feature bodies, evaluate each card against all eight checks:
+Before delivering or revising Feature bodies, evaluate each card against all nine checks:
 
 1. Opening benefit: the first sentence stands alone, gives a specific reader benefit, and does not restate the heading.
 2. Product mechanism: explain what Virash does and how the capability delivers that benefit.
@@ -206,6 +206,8 @@ Before delivering or revising Feature bodies, evaluate each card against all eig
 6. Outline and section roles: check each card against the user's approved capabilities and benefits. Keep Features distinct from one another and from Use Cases.
 7. English and limits: use natural English, supported claims, natural keyword placement, and independently checked heading and body character counts.
 8. Benefit deduplication: within a card, avoid restating the opening benefit in the ending. Across cards, avoid repeatedly concluding with the same benefit, such as saving time or avoiding filming. Give each card its own relevant value.
+
+9. Approved outline coverage: reverse-map each finished Feature to the latest approved Chinese framework and annotations. Account for every assigned capability, detail, benefit, outcome, and required keyword. Do not replace or omit approved points to improve length or fluency. Mark anything unsupported and revise missing coverage before delivery.
 
 If an assigned capability or benefit is absent, a product claim is unsupported, or the cause and result do not connect, revise before delivery. Apply all eight checks to each card; do not treat a numerical score as a substitute for fixing a substantive failure.
 
