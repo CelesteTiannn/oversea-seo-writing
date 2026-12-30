@@ -1,0 +1,4 @@
+interface:
+  display_name: "Virash｜Essio 落地页配图与发布前检查"
+  short_description: "从本地文件夹上传 Virash 素材库，匹配落地页并核验草稿和 Beta 配图"
+  default_prompt: "使用 $virash-essio-landing-images 按指定文件夹和 Essio 页面执行配图。"
