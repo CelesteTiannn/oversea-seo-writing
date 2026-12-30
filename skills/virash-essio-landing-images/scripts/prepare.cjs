@@ -109,6 +109,11 @@ function compress(src,bytes,ext,tmp){
  }
  throw Error('无法压到 300 KB 以内')
 }
+function imageStem(key,title,prefix=''){
+ const step=/^Step\s*0*([1-9]\d*)$/i.exec(key.trim())
+ const body=step?clean(title).replace(/^(?:step-?\d+-)+/i,''):clean(title)
+ return (step?'step'+step[1].padStart(2,'0')+'-':'')+(prefix?clean(prefix)+'-':'')+body
+}
 function main(){
  const [zip,copy,prefix]=process.argv.slice(2)
  if(!zip)throw Error('用法: node prepare.cjs 图片.zip [文案.md 或匹配.json] [可选前缀]')
@@ -122,8 +127,8 @@ function main(){
   const src=path.join(root,'input.'+ext)
   fs.writeFileSync(src,data)
   const result=compress(src,data.length,ext,root)
-  const name=(prefix?clean(prefix)+'-':'')+base+'.'+result.ext
-  const ready=!!base&&!seen.has(name)&&Buffer.byteLength(name)<240
+  const name=imageStem(key,title,prefix)+'.'+result.ext
+  const ready=!!base&&!name.includes("-.")&&!seen.has(name)&&Buffer.byteLength(name)<240
   const file=ready?'upload/'+name:'review-'+(i+1)+'.'+result.ext
   if(base&&seen.has(name))throw Error('重复名称，请提供逐文件映射：'+name)
   if(ready)seen.add(name)
@@ -138,4 +143,4 @@ function main(){
  }catch(e){fs.rmSync(root,{recursive:true,force:true});throw e}
 }
 if(require.main===module)main()
-module.exports={slot,parseCopy,clean,unpack}
+module.exports={imageStem,slot,parseCopy,clean,unpack}
